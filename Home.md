@@ -1,7 +1,7 @@
 Welcome to the ChatterServer wiki!
 
 # Q&A
-**Q:** How do I run my own server?
+**Q:** How do I run my own server?__
 **A:** [Check it out](https://github.com/orzel1244/ChatterServer/wiki/Running-the-server)
 
 **Q:** Can I make my own Chatter client?
